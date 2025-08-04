@@ -1,0 +1,2 @@
+# This file ensures the segments directory is tracked by Git
+# Video segment files are ignored by .gitignore

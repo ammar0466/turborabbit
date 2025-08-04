@@ -1,0 +1,56 @@
+{
+  "app": {
+    "name": "TurboRabbit",
+    "version": "1.0.0",
+    "autoStart": false,
+    "defaultKeywords": ["viral", "trending", "funny", "dance", "comedy", "music"],
+    "logLevel": "info"
+  },
+  "scheduler": {
+    "searchInterval": "0 */2 * * *",
+    "postInterval": "*/30 * * * *",
+    "cleanupInterval": "0 2 * * *",
+    "maxVideosPerSearch": 10,
+    "maxPostsPerInterval": 3,
+    "duplicateWindowDays": 7,
+    "retryFailedPosts": true,
+    "maxRetries": 3
+  },
+  "tiktok": {
+    "rateLimitDelay": 2000,
+    "maxRetries": 3,
+    "minDuration": 5,
+    "maxDuration": 180,
+    "excludeAuthors": []
+  },
+  "videoProcessor": {
+    "maxSegmentDuration": 30,
+    "maxFileSize": 16777216,
+    "videoQuality": "medium",
+    "downloadTimeout": 30000
+  },
+  "whatsapp": {
+    "maxStatusDuration": 30,
+    "maxFileSize": 16777216,
+    "supportedFormats": [".mp4", ".mov", ".avi"],
+    "delayBetweenShares": 3000,
+    "addPartNumbers": true
+  },
+  "fileManager": {
+    "maxStorageSize": 5368709120,
+    "maxFileAge": 604800000,
+    "cleanupOnStartup": true
+  },
+  "duplicateChecker": {
+    "windowDays": 7,
+    "similarityThreshold": 0.8,
+    "checkHash": false,
+    "checkSimilarity": true,
+    "checkAuthor": true
+  },
+  "database": {
+    "dbPath": "./data/turborabbit.db",
+    "backupInterval": "0 3 * * *",
+    "maxBackups": 7
+  }
+}
